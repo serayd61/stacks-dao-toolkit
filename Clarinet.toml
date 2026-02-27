@@ -1,0 +1,37 @@
+[project]
+name = "stacks-dao-toolkit"
+description = "DAO governance toolkit for Stacks blockchain"
+authors = []
+telemetry = true
+cache_dir = "./.cache"
+
+[repl.analysis]
+passes = ["check_checker"]
+check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
+
+[contracts]
+
+[contracts.dao-core]
+path = "contracts/dao-core.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.treasury-manager]
+path = "contracts/treasury-manager.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.token-voting]
+path = "contracts/token-voting.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.proposal-engine]
+path = "contracts/proposal-engine.clar"
+clarity_version = 2
+epoch = 2.5
+
+[contracts.membership-nft]
+path = "contracts/membership-nft.clar"
+clarity_version = 2
+epoch = 2.5
